@@ -3,7 +3,7 @@
 Ce modèle permet de visualiser globalement les différents acteurs du projet ainsi que les relations qu'ils entretiennent. 
 
 <p align="center">
-    <img src="img/le_modele_conceptuel.png" width="90%">
+    <img src="img/le_modele_conceptuel.png" width="95%">
 </p>
 
 # Modèle Physique
