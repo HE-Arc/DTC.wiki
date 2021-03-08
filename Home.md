@@ -22,7 +22,7 @@ Ils doivent pouvoir (Must Have) :
 
 Les utilisateurs de DTC devraient également pouvoir (Nice to Have) :
 
-* * Aimer (« Liker ») des clips ;
+* Aimer (« Liker ») des clips ;
 * S’abonner (« Subscribe ») à d’autres utilisateurs ;
 * Visualiser les clips aimés par les utilisateurs auxquels ils sont abonnés ;
 * Suivre (« Follow ») d’autres streamers qu’ils ne suivent pas sur Twitch ;
