@@ -15,12 +15,12 @@ Dans le cadre du cours de développement web de 3ème année, les étudiants doi
 
 Le but de ce projet est de proposer une plateforme de visualisation de clips pour les utilisateurs de Twitch.
 
-Ils doivent pouvoir (Must Have) :
+Ils doivent pouvoir ("Must Have") :
 
 * Se connecter avec leur compte Twitch ;
 * Visualiser les clips des streamers qu’ils suivent sur Twitch.
 
-Les utilisateurs de DTC devraient également pouvoir (Nice to Have) :
+Les utilisateurs de DTC devraient également pouvoir ("Nice to Have") :
 
 * Aimer (« Liker ») des clips ;
 * S’abonner (« Subscribe ») à d’autres utilisateurs ;
