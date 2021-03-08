@@ -55,5 +55,6 @@ Le travail sera organisé de la manière suivante :
 # Liens
 
 * [**Modèles de stockage**](Modèles-de-stockage)
+* [**Cahier des charges en pdf**](file/DTC_CdC.pdf)
 
 </div>
