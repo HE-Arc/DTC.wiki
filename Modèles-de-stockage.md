@@ -11,5 +11,5 @@ Ce modèle permet de visualiser globalement les différents acteurs du projet ai
 Ce modèle permet une visualisation plus fidèle de la base de données qui sera réalisée. Les relations entre les acteurs sont "transformées" en fonction de leur type respectif (1:1, 1:N ou N:N).
 
 <p align="center">
-    <img src="img/modele_physique.png" width="60%">
+    <img src="img/modele_physique.png" width="75%">
 </p>
