@@ -5,7 +5,7 @@
 <p align="center">
     <img src="img/logo_dev.png" width="50%">
 </p>
-
+</div>
 # Contexte
 
 Dans le cadre du cours de développement web de 3ème année, les étudiants doivent réaliser une application web avec l’aide du Framework Python Django. Ce projet doit au minimum être « viable » et « crédible », cela signifie qu’il doit avoir un intérêt et une utilité « réelle » et être « réa-liste ».
