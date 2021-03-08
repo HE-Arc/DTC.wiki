@@ -5,4 +5,44 @@
 <p align="center">
     <img src="img/logo_dev.png" width="50%">
 </p>
+
+# Contexte
+
+Dans le cadre du cours de développement web de 3ème année, les étudiants doivent réaliser une application web avec l’aide du Framework Python Django. Ce projet doit au minimum être « viable » et « crédible », cela signifie qu’il doit avoir un intérêt et une utilité « réelle » et être « réa-liste ».
+
+# Buts du projet
+
+Le but de ce projet est de proposer une plateforme de visualisation de clips pour les utilisateurs de Twitch. Ils peuvent :
+* Se connecter avec leur compte Twitch ;
+* Visualiser les clips des streamers qu’ils suivent ;
+* Aimer (« liker ») des clips.
+
+Les utilisateurs de DTC peuvent également :
+* Suivre (« Follow ») d’autres utilisateurs ;
+* Visualiser les clips que les utilisateurs qu’ils suivent ont eux-mêmes aimés.
+
+# Démarche proposée
+
+Le travail sera organisé de la manière suivante :
+
+* Analyse :
+  + Étude du Framework Python Django
+  + Étude de l’API Twitch
+
+- Conception :
+  + Réalisation des différentes maquettes UI
+  + Réalisation des modèles de stockage (base de données)
+  + Réalisation schéma interaction utilisateur (UseCase)
+
+* Implémentation : 
+  + Utilisation du système de login Auth0
+  + Implémentation de la BDD sur la bases des modèles de stockage
+  + Création d’une activité et ses conditions
+  + Affichage des activités des associations sur la page de principale
+
+# Contraintes
+
+* Utilisation du Framework Python Django
+* Utilisation de l’API Twitch
+
 </div>
