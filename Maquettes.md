@@ -8,7 +8,7 @@ Une maquette a été réalisée, permettant de :
 
 <div align="center">
 
-## Insérez petite maquette
+**Insérez petite maquette**
 
 </div>
 
