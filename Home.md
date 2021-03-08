@@ -52,4 +52,8 @@ Le travail sera organisé de la manière suivante :
 * Utilisation du Framework Python Django
 * Utilisation de l’API Twitch
 
+# Liens
+
+* [**Modèles de stockage**](Modèles-de-stockage)
+
 </div>
