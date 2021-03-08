@@ -14,13 +14,17 @@ Dans le cadre du cours de développement web de 3ème année, les étudiants doi
 # Buts du projet
 
 Le but de ce projet est de proposer une plateforme de visualisation de clips pour les utilisateurs de Twitch. Ils peuvent :
+
 * Se connecter avec leur compte Twitch ;
-* Visualiser les clips des streamers qu’ils suivent ;
-* Aimer (« liker ») des clips.
+* Visualiser les clips des streamers qu’ils suivent sur Twitch ;
+* Aimer (« Liker ») des clips.
 
 Les utilisateurs de DTC peuvent également :
-* Suivre (« Follow ») d’autres utilisateurs ;
-* Visualiser les clips que les utilisateurs qu’ils suivent ont eux-mêmes aimés.
+
+* S’abonner (« Subscribe ») à d’autres utilisateurs ;
+* Visualiser les clips aimés par les utilisateurs auxquels ils sont abonnés ;
+* Suivre (« Follow ») d’autres streamers qu’ils ne suivent pas sur Twitch ;
+* Visualiser les clips des streamers qu’ils suivent seulement sur DTC.
 
 # Démarche proposée
 
