@@ -44,8 +44,7 @@ Le travail sera organisé de la manière suivante :
 * Implémentation : 
   + Utilisation du système de login Auth0
   + Implémentation de la BDD sur la bases des modèles de stockage
-  + Création d’une activité et ses conditions
-  + Affichage des activités des associations sur la page de principale
+  + Affichage des clips des stremers sur la page de principale
 
 # Contraintes
 
