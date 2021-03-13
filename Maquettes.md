@@ -8,7 +8,7 @@ Une maquette a été réalisée, permettant de :
 
 
 <p align="center">
-    <img src="img/maquette.png" width="95%">
+    <img src="img/maquette.png" width="100%">
 </p>
 
 
