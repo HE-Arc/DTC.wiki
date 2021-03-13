@@ -6,10 +6,12 @@ Une maquette a été réalisée, permettant de :
 * Visualiser lien et la communication entre les différentes activités du projet ;
 * Voir les différentes interactions possibles pour l'utilisateur.
 
-<div align="center">
 
-**Insérez petite maquette**
+<p align="center">
+    <img src="img/maquette.png" width="95%">
+</p>
 
-</div>
+
+**Si besoin, une version SVG de la maquette est disponible [ici](img/maquette.zip).**
 
 </div>
