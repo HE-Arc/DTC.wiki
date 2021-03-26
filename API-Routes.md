@@ -1,7 +1,7 @@
 |Action|URL|Options|Auth|Details|Implemented|
 |------|---|-------|----|-------|-----------|
 |GET|/ OR /index| | No | Default page | ✔️ |
-|GET| /loggingin| | No | Form to log in | ✔️ |
+|GET| /login| | No | Form to log in | ✔️ |
 |POST| /login | | No | Connect user | ✔️ |
 |GET| /signup | | No | Form to sign up | ✔️ |
 |POST| /user/new | | No | Create new user | ✔️ |
