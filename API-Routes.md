@@ -5,9 +5,9 @@
 |POST| /login | | No | Connect user | ✔️ |
 |GET| /signup | | No | Form to sign up | ✔️ |
 |POST| /user/new | | No | Create new user | ✔️ |
-|GET| /home | top(optional)| Yes | Home with clips of user | |
-|PATCH| /home | streamer_id(required) | Yes | Toggle on/off streamer | |
-|GET| /profile | | Yes | Show user's profile | |
+|GET| /home | top(optional)| Yes | Home with clips of user | ✔️ |
+|POST| /home | streamer_id(required) | Yes | Toggle on/off streamer | ✔️ |
+|GET| /profile | | Yes | Show user's profile | ✔️ |
 |GET| /syncfollows | | Yes | Synchronize followers from API Twitch | |
 |POST| /like | id_clip(required) | Yes | Like a clip | |
 |DELETE| /like | id_clip(required) | Yes | Unlike a clip | |
